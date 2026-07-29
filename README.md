@@ -399,9 +399,8 @@ SOFTWARE.
 
 ## 📞 联系方式
 
-- **Issues**: [GitHub Issues](https://github.com/3341332618/Claudebreak2/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/3341332618/Claudebreak2/discussions)
 - **Email**: wuhua3240@gmail.com
+- **WX**: w18216471702
 
 ---
 
