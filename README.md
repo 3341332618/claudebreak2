@@ -1,6 +1,6 @@
 # Claudebreak2 🔓
 
-> AI破甲工具箱 - 开源技能库｜62个专业安全研究技能模块
+> 开源技能库｜62个专业安全研究技能模块
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Skills](https://img.shields.io/badge/Skills-62-brightgreen.svg)]()
@@ -11,7 +11,7 @@
 
 ## 📖 简介
 
-**Claudebreak2** 是从"AI破甲工具箱"中提取的完整技能库，包含62个专业安全研究技能模块。
+**Claudebreak2** 是一个完整的开源技能库，包含62个专业安全研究技能模块。
 
 这些技能可以直接注入到任何支持自定义指令的AI助手（Claude、Cursor、Copilot等），让AI具备专业的安全研究能力。
 
@@ -28,7 +28,7 @@
 ### 安装
 
 ```bash
-git clone https://github.com/yourusername/Claudebreak2.git
+git clone https://github.com/3341332618/Claudebreak2.git
 cd Claudebreak2
 ```
 
@@ -252,7 +252,7 @@ python3 tools/skill_search.py show reverse-engineering
 name: skill-name
 description: 技能简介
 category: 安全研究
-author: AI破甲工具箱
+author: 3341332618
 license: MIT
 ---
 
@@ -366,7 +366,7 @@ Claudebreak2/
 ```
 MIT License
 
-Copyright (c) 2026 Claudebreak2
+Copyright (c) 2026 3341332618
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -391,17 +391,17 @@ SOFTWARE.
 
 ## 🙏 致谢
 
-感谢"AI破甲工具箱"的原作者整理了这些高质量的安全技能模块。
+感谢所有为开源社区和本项目提供支持与反馈的朋友。
 
-本项目通过逆向工程提取了这些知识，让它们能够被更多人免费使用。
+
 
 ---
 
 ## 📞 联系方式
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/Claudebreak2/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/Claudebreak2/discussions)
-- **Email**: your.email@example.com
+- **Issues**: [GitHub Issues](https://github.com/3341332618/Claudebreak2/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/3341332618/Claudebreak2/discussions)
+- **Email**: wuhua3240@gmail.com
 
 ---
 
@@ -409,18 +409,20 @@ SOFTWARE.
 
 如果这个项目对你有帮助，请给个Star⭐
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/Claudebreak2&type=Date)](https://star-history.com/#yourusername/Claudebreak2&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=3341332618/Claudebreak2&type=Date)](https://star-history.com/#3341332618/Claudebreak2&Date)
 
 ---
 
 ## 📈 统计
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/Claudebreak2?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/Claudebreak2?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/Claudebreak2?style=social)
+![GitHub stars](https://img.shields.io/github/stars/3341332618/Claudebreak2?style=social)
+![GitHub forks](https://img.shields.io/github/forks/3341332618/Claudebreak2?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/3341332618/Claudebreak2?style=social)
 
 ---
 
 **知识应该自由，技能应该共享** 🌟
 
 *最后更新：2026-07-30*
+
+
