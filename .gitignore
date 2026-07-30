@@ -28,3 +28,7 @@ exported_skills/
 
 # Logs
 *.log
+
+# Local docs not for upload
+CHANGELOG.md
+RELEASE_NOTES.md
